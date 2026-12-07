@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05 04:42",
-  "base_date": "2026-12-05",
+  "updated_at": "2026-12-08 05:45",
+  "base_date": "2026-12-08",
   "assets": [
     {
       "id": "kr_stock",
@@ -9,10 +9,10 @@
       "ticker": "294400",
       "tax_group": "국내주식형",
       "standard": {
-        "current_price": 108355,
+        "current_price": 107535,
         "high_12m": 181425,
         "cutoff_price": 172354,
-        "drawdown_pct": -40.28,
+        "drawdown_pct": -40.73,
         "is_active": false,
         "weight_pct": 0,
         "points_used": 12
@@ -25,10 +25,10 @@
       "ticker": "133690",
       "tax_group": "해외·채권형",
       "standard": {
-        "current_price": 157740,
+        "current_price": 155225,
         "high_12m": 204499,
         "cutoff_price": 194274,
-        "drawdown_pct": -22.87,
+        "drawdown_pct": -24.09,
         "is_active": false,
         "weight_pct": 0,
         "points_used": 12
@@ -41,10 +41,10 @@
       "ticker": "439870",
       "tax_group": "해외·채권형",
       "standard": {
-        "current_price": 96900,
+        "current_price": 97495,
         "high_12m": 106245,
         "cutoff_price": 100933,
-        "drawdown_pct": -8.8,
+        "drawdown_pct": -8.24,
         "is_active": false,
         "weight_pct": 0,
         "points_used": 12
@@ -57,10 +57,10 @@
       "ticker": "476760",
       "tax_group": "해외·채권형",
       "standard": {
-        "current_price": 8355,
+        "current_price": 8330,
         "high_12m": 10458,
         "cutoff_price": 9935,
-        "drawdown_pct": -20.11,
+        "drawdown_pct": -20.35,
         "is_active": false,
         "weight_pct": 0,
         "points_used": 12
@@ -73,20 +73,20 @@
       "ticker": "411060",
       "tax_group": "금현물형",
       "standard": {
-        "current_price": 21565,
+        "current_price": 22200,
         "high_12m": 35440,
         "cutoff_price": 33668,
-        "drawdown_pct": -39.15,
+        "drawdown_pct": -37.36,
         "is_active": false,
         "weight_pct": 0,
         "points_used": 12
       },
       "alt_signal": {
         "ticker": "0064K0",
-        "current_price": 10055,
+        "current_price": 10350,
         "high_12m": 15660,
         "cutoff_price": 14877,
-        "drawdown_pct": -35.79,
+        "drawdown_pct": -33.91,
         "is_active": false,
         "weight_pct": 0,
         "points_used": 12
