@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17 23:20",
-  "base_date": "2026-12-17",
+  "updated_at": "2026-12-18 22:50",
+  "base_date": "2026-12-18",
   "assets": [
     {
       "id": "kr_stock",
@@ -9,10 +9,10 @@
       "ticker": "294400",
       "tax_group": "국내주식형",
       "standard": {
-        "current_price": 105465,
+        "current_price": 104960,
         "high_12m": 181425,
         "cutoff_price": 172354,
-        "drawdown_pct": -41.87,
+        "drawdown_pct": -42.15,
         "is_active": false,
         "weight_pct": 0,
         "points_used": 12
@@ -25,10 +25,10 @@
       "ticker": "133690",
       "tax_group": "해외·채권형",
       "standard": {
-        "current_price": 158265,
+        "current_price": 160750,
         "high_12m": 204499,
         "cutoff_price": 194274,
-        "drawdown_pct": -22.61,
+        "drawdown_pct": -21.39,
         "is_active": false,
         "weight_pct": 0,
         "points_used": 12
@@ -41,10 +41,10 @@
       "ticker": "439870",
       "tax_group": "해외·채권형",
       "standard": {
-        "current_price": 96440,
+        "current_price": 96170,
         "high_12m": 102581,
         "cutoff_price": 97452,
-        "drawdown_pct": -5.99,
+        "drawdown_pct": -6.25,
         "is_active": false,
         "weight_pct": 0,
         "points_used": 12
@@ -57,10 +57,10 @@
       "ticker": "476760",
       "tax_group": "해외·채권형",
       "standard": {
-        "current_price": 8620,
+        "current_price": 8535,
         "high_12m": 10458,
         "cutoff_price": 9935,
-        "drawdown_pct": -17.58,
+        "drawdown_pct": -18.39,
         "is_active": false,
         "weight_pct": 0,
         "points_used": 12
@@ -73,20 +73,20 @@
       "ticker": "411060",
       "tax_group": "금현물형",
       "standard": {
-        "current_price": 22295,
+        "current_price": 22150,
         "high_12m": 35440,
         "cutoff_price": 33668,
-        "drawdown_pct": -37.09,
+        "drawdown_pct": -37.5,
         "is_active": false,
         "weight_pct": 0,
         "points_used": 12
       },
       "alt_signal": {
         "ticker": "0064K0",
-        "current_price": 10365,
+        "current_price": 10325,
         "high_12m": 15660,
         "cutoff_price": 14877,
-        "drawdown_pct": -33.81,
+        "drawdown_pct": -34.07,
         "is_active": false,
         "weight_pct": 0,
         "points_used": 12
@@ -98,6 +98,6 @@
     "name": "현금성 대기 (단기채/MMF)",
     "desc": "초단기 머니마켓(MMF) ETF",
     "ticker": "455890",
-    "current_price": 54655
+    "current_price": 54665
   }
 }
