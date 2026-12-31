@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31 00:06",
-  "base_date": "2026-12-31",
+  "updated_at": "2027-01-01 00:16",
+  "base_date": "2027-01-01",
   "assets": [
     {
       "id": "kr_stock",
@@ -74,19 +74,19 @@
       "tax_group": "금현물형",
       "standard": {
         "current_price": 21350,
-        "high_12m": 35440,
-        "cutoff_price": 33668,
-        "drawdown_pct": -39.76,
+        "high_12m": 33530,
+        "cutoff_price": 31854,
+        "drawdown_pct": -36.33,
         "is_active": false,
         "weight_pct": 0,
         "points_used": 12
       },
       "alt_signal": {
         "ticker": "0064K0",
-        "current_price": 10060,
+        "current_price": 9960,
         "high_12m": 15660,
         "cutoff_price": 14877,
-        "drawdown_pct": -35.76,
+        "drawdown_pct": -36.4,
         "is_active": false,
         "weight_pct": 0,
         "points_used": 12
